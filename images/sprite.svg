@@ -1,0 +1,46 @@
+<svg width="0" height="0" class="hidden">
+  <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" id="ic_arr_ver">
+    <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+  <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" id="ic_arrow_hor">
+    <path d="M8.00016 12.6667L3.3335 8L8.00016 3.33334" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M12.6668 8H3.3335" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+  <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" id="ic_bad">
+    <path d="M14 25.6667C20.4433 25.6667 25.6667 20.4434 25.6667 14C25.6667 7.55672 20.4433 2.33337 14 2.33337C7.55667 2.33337 2.33333 7.55672 2.33333 14C2.33333 20.4434 7.55667 25.6667 14 25.6667Z" stroke="currentColor" stroke-width="2.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M17.5 10.5L10.5 17.5" stroke="currentColor" stroke-width="2.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M10.5 10.5L17.5 17.5" stroke="currentColor" stroke-width="2.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+  <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" id="ic_calendar">
+    <path d="M5.33325 1.33331V3.99998" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M10.6667 1.33331V3.99998" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M12.6667 2.66669H3.33333C2.59695 2.66669 2 3.26364 2 4.00002V13.3334C2 14.0697 2.59695 14.6667 3.33333 14.6667H12.6667C13.403 14.6667 14 14.0697 14 13.3334V4.00002C14 3.26364 13.403 2.66669 12.6667 2.66669Z" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M2 6.66669H14" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+  <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" id="ic_check">
+    <path d="M7.5 10L9.16667 11.6667L12.5 8.33337" stroke="currentColor" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+  <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" id="ic_cross">
+    <path d="M12.5 7.5L7.5 12.5" stroke="currentColor" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M7.5 7.5L12.5 12.5" stroke="currentColor" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+  <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" id="ic_email">
+    <path d="M13.3333 2.6665H2.66668C1.9303 2.6665 1.33334 3.26346 1.33334 3.99984V11.9998C1.33334 12.7362 1.9303 13.3332 2.66668 13.3332H13.3333C14.0697 13.3332 14.6667 12.7362 14.6667 11.9998V3.99984C14.6667 3.26346 14.0697 2.6665 13.3333 2.6665Z" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M14.6667 4.6665L8.68668 8.4665C8.48086 8.59545 8.24289 8.66384 8.00001 8.66384C7.75713 8.66384 7.51916 8.59545 7.31334 8.4665L1.33334 4.6665" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+  <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" id="ic_good">
+    <path d="M14 25.6667C20.4433 25.6667 25.6666 20.4434 25.6666 14C25.6666 7.55672 20.4433 2.33337 14 2.33337C7.55666 2.33337 2.33331 7.55672 2.33331 14C2.33331 20.4434 7.55666 25.6667 14 25.6667Z" stroke="currentColor" stroke-width="2.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M10.5 14L12.8333 16.3333L17.5 11.6666" stroke="currentColor" stroke-width="2.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+  <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" id="ic_location">
+    <path d="M13.3333 6.66683C13.3333 9.9955 9.64066 13.4622 8.40066 14.5328C8.28514 14.6197 8.14452 14.6667 7.99999 14.6667C7.85546 14.6667 7.71484 14.6197 7.59932 14.5328C6.35932 13.4622 2.66666 9.9955 2.66666 6.66683C2.66666 5.25234 3.22856 3.89579 4.22875 2.89559C5.22895 1.8954 6.5855 1.3335 7.99999 1.3335C9.41448 1.3335 10.771 1.8954 11.7712 2.89559C12.7714 3.89579 13.3333 5.25234 13.3333 6.66683Z" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M8 8.6665C9.10457 8.6665 10 7.77107 10 6.6665C10 5.56193 9.10457 4.6665 8 4.6665C6.89543 4.6665 6 5.56193 6 6.6665C6 7.77107 6.89543 8.6665 8 8.6665Z" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+  <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" id="ic_phone">
+    <path d="M14.6667 11.2802V13.2802C14.6674 13.4659 14.6294 13.6497 14.555 13.8198C14.4806 13.9899 14.3715 14.1426 14.2347 14.2681C14.0979 14.3937 13.9364 14.4892 13.7605 14.5487C13.5846 14.6082 13.3983 14.6303 13.2133 14.6136C11.1619 14.3907 9.19134 13.6897 7.46001 12.5669C5.84923 11.5433 4.48356 10.1777 3.46001 8.56689C2.33333 6.8277 1.63217 4.84756 1.41334 2.78689C1.39668 2.60254 1.41859 2.41673 1.47767 2.24131C1.53676 2.06589 1.63172 1.90469 1.75652 1.76797C1.88131 1.63126 2.03321 1.52203 2.20253 1.44724C2.37186 1.37245 2.5549 1.33374 2.74001 1.33356H4.74001C5.06354 1.33038 5.3772 1.44495 5.62251 1.65592C5.86783 1.86689 6.02806 2.15986 6.07334 2.48023C6.15775 3.12027 6.31431 3.74871 6.54001 4.35356C6.6297 4.59218 6.64911 4.8515 6.59594 5.10081C6.54277 5.35012 6.41925 5.57897 6.24001 5.76023L5.39334 6.60689C6.34238 8.27592 7.72431 9.65786 9.39334 10.6069L10.24 9.76023C10.4213 9.58099 10.6501 9.45746 10.8994 9.40429C11.1487 9.35112 11.4081 9.37053 11.6467 9.46023C12.2515 9.68593 12.88 9.84248 13.52 9.92689C13.8439 9.97258 14.1396 10.1357 14.351 10.3852C14.5624 10.6348 14.6748 10.9533 14.6667 11.2802Z" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+  <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" id="ic_time">
+    <path d="M7.99992 14.6667C11.6818 14.6667 14.6666 11.6819 14.6666 8.00001C14.6666 4.31811 11.6818 1.33334 7.99992 1.33334C4.31802 1.33334 1.33325 4.31811 1.33325 8.00001C1.33325 11.6819 4.31802 14.6667 7.99992 14.6667Z" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path d="M8 4V8L10.6667 9.33333" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+</svg>
